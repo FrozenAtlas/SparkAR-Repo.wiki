@@ -18,3 +18,4 @@
 | [Voice Modification](https://www.youtube.com/watch?v=66sEjC1-y3A) | A Video tutorial to create voice effects | [Robbie Carvalho](https://www.youtube.com/channel/UCWkSJvFF7m-CstbIh9YnKYw) |
 | [Light Effects](https://www.youtube.com/watch?v=l2pdFe5YdZ8) | A Video tutorial on how to create light material with image | [Robbie Carvalho](https://www.youtube.com/channel/UCWkSJvFF7m-CstbIh9YnKYw) |
 | [Occluder Cut Tutorial](https://youtu.be/0aWK8mXwBwM) | A Video tutorial on how to create occluder panel cuts | [Alex Dohotaru](https://www.youtube.com/channel/UCnwvKTEUeFEq_ZtHCw5klRQ) |  
+| [Marker / Target Tracker](https://www.youtube.com/watch?v=5C2OCgx65S8) | A Video tutorial on how to create a tracked marker effect (Spanish w/ English subtitles) | [Emilio Vgs](https://www.youtube.com/channel/UC2Cixv8Y6__g2tO8_AlJD0A)|
