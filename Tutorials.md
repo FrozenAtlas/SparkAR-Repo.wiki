@@ -13,3 +13,8 @@
 | [Face Deformations](https://www.youtube.com/watch?v=awJsJzTP4Dc) | A Video tutorial on how to do face deformations | [Luke Hurd](https://www.youtube.com/channel/UCO6QRYjZfbYcdwwHv5vmf3Q)|
 | [Face Mesh](https://www.youtube.com/watch?v=CkVPmixUqGA) | A Video tutorial on how use a face mesh | [Luke Hurd](https://www.youtube.com/channel/UCO6QRYjZfbYcdwwHv5vmf3Q)|
 | [Animation Basics](https://www.youtube.com/watch?v=mit9xcOSsUQ) | A Video tutorial on animation basics | [Luke Hurd](https://www.youtube.com/channel/UCO6QRYjZfbYcdwwHv5vmf3Q)|
+| [Portal](https://arfected.com/how-to-portal) | A detailed tutorial on how to create portals in SparkAR | [ARfected](https://arfected.com/) |
+| [Segmentation](https://www.youtube.com/watch?v=REqpibMDZv4) | A Video tutorial on how to segment in SparkAR | [Robbie Carvalho](https://www.youtube.com/channel/UCWkSJvFF7m-CstbIh9YnKYw) |
+| [Voice Modification](https://www.youtube.com/watch?v=66sEjC1-y3A) | A Video tutorial to create voice effects | [Robbie Carvalho](https://www.youtube.com/channel/UCWkSJvFF7m-CstbIh9YnKYw) |
+| [Light Effects](https://www.youtube.com/watch?v=l2pdFe5YdZ8) | A Video tutorial on how to create light material with image | [Robbie Carvalho](https://www.youtube.com/channel/UCWkSJvFF7m-CstbIh9YnKYw) |
+| [Occluder Cut Tutorial](https://youtu.be/0aWK8mXwBwM) | A Video tutorial on how to create occluder panel cuts | [Alex Dohotaru](https://www.youtube.com/channel/UCnwvKTEUeFEq_ZtHCw5klRQ) |  
