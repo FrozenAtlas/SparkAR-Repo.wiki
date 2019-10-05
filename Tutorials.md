@@ -8,3 +8,4 @@
 | [Native Picker in Patch Editor](https://forum.sparkar.wiki/d/126-tutorial-use-native-picker-selection-index-in-patch-editor) | How to use the Native UI picker in your Effect | [billynyh](https://github.com/billynyh) |
 | [Neck Bending](https://www.facebook.com/groups/SparkARcommunity/permalink/410394299372618/) | A Video tutorial on how to do neck bending models | [Nelson Rebolo](https://www.facebook.com/Nelson.Rebolo)|
 | [3D Spray (Paint)](https://www.facebook.com/groups/SparkARcommunity/permalink/712062509205794/) | A Video tutorial on how to create an effect to spray in 3D | [Tato Fernandez](https://www.facebook.com/tato?)|
+| [Spark AR Game](https://www.youtube.com/playlist?list=PLUn_zuDxW8B7EVD8hvtLaVZJcuf2Lc0ka) | A series of Video tutorials on how to create minigames in SparkAR | [Maru Studio](https://www.youtube.com/channel/UCcFy_yfaBHp2z-fceORWsWg)|
