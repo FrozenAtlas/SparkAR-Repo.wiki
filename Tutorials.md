@@ -7,4 +7,4 @@
 | [SDF Repeat Hexagon and Texture Transform](https://forum.sparkar.wiki/d/125-tutorial-sdf-repeat-hexagon-and-texture-transform) | Steps to create a repeating hexagon pattern | [billynyh](https://github.com/billynyh) |
 | [Native Picker in Patch Editor](https://forum.sparkar.wiki/d/126-tutorial-use-native-picker-selection-index-in-patch-editor) | How to use the Native UI picker in your Effect | [billynyh](https://github.com/billynyh) |
 | [Neck Bending](https://www.facebook.com/groups/SparkARcommunity/permalink/410394299372618/) | A Video tutorial on how to do neck bending models | [Nelson Rebolo](https://www.facebook.com/Nelson.Rebolo)|
-| [3D Spray (Paint) | A Video tutorial on how to create an effect to spray in 3D | [Tato Fernandez](https://www.facebook.com/tato?)|
+| [3D Spray (Paint)](https://www.facebook.com/groups/SparkARcommunity/permalink/712062509205794/) | A Video tutorial on how to create an effect to spray in 3D | [Tato Fernandez](https://www.facebook.com/tato?)|
