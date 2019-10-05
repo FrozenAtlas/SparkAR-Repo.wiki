@@ -1,6 +1,8 @@
 
 | Title | Description | Creator |
 | ------------- | ------------- | ------------- |
+| [Official SparkAR Documentation](https://sparkar.facebook.com/ar-studio/learn/documentation/) | Great starting point to learn how to use SparkAR | SparkAR |
 | [SparkAR Wiki Beginner Tutorials](https://sparkar.wiki/en/Tutorials/Beginner) | A page detailing SparkAR for beginners (Still heavily under construction!) | |
 | [SparkAR TV](https://billynyh.github.io/spark-ar-tv/en/) | A page with tons of video tutorials for SparkAR |[billynyh](https://github.com/billynyh)|
-| [SDF repeat hexagon and texture transform](https://forum.sparkar.wiki/d/125-tutorial-sdf-repeat-hexagon-and-texture-transform) | Steps to create a repeating hexagon pattern | [billynyh](https://github.com/billynyh) |
+| [SDF Repeat Hexagon and Texture Transform](https://forum.sparkar.wiki/d/125-tutorial-sdf-repeat-hexagon-and-texture-transform) | Steps to create a repeating hexagon pattern | [billynyh](https://github.com/billynyh) |
+| [Native Picker in Patch Editor](https://forum.sparkar.wiki/d/126-tutorial-use-native-picker-selection-index-in-patch-editor) | How to use the Native UI picker in your Effect | [billynyh](https://github.com/billynyh) |
