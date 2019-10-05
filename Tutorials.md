@@ -10,3 +10,4 @@
 | [3D Spray (Paint)](https://www.facebook.com/groups/SparkARcommunity/permalink/712062509205794/) | A Video tutorial on how to create an effect to spray in 3D | [Tato Fernandez](https://www.facebook.com/tato?)|
 | [Spark AR Game](https://www.youtube.com/playlist?list=PLUn_zuDxW8B7EVD8hvtLaVZJcuf2Lc0ka) | A series of Video tutorials on how to create minigames in SparkAR | [Maru Studio](https://www.youtube.com/channel/UCcFy_yfaBHp2z-fceORWsWg)|
 | [Sharing patches](https://www.youtube.com/watch?v=sBoMUuuxC0A) | A Video tutorial on how to share your patches to others (Luke's channel also has a very good amount of tutorials for SparkAR)| [Luke hurd](https://www.youtube.com/channel/UCO6QRYjZfbYcdwwHv5vmf3Q)|
+| [Face Deformations](https://www.youtube.com/watch?v=awJsJzTP4Dc) | A Video tutorial on how to do face deformations | [Luke hurd](https://www.youtube.com/channel/UCO6QRYjZfbYcdwwHv5vmf3Q)|
